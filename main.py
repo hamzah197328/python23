@@ -23,5 +23,6 @@ while True:
     print("Results:")
     print(f"Prime: {'Yes' if primes else 'No'}")
     print(f"Palindrome: {'Yes' if palindrome else 'No'}")
+    print("good bye")
     
     
